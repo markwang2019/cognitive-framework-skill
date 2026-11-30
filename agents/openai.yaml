@@ -1,0 +1,13 @@
+interface:
+  display_name: 认知框架、目标设定与判定标准
+  short_description: 用八个维度理解事物，明确目标，再用七项标准检验分析
+  default_prompt: 用 $cognitive-framework-skill 分析这个案例，设定我需要达到的理解目标，并按七项标准验收。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
